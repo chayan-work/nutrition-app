@@ -1,25 +1,59 @@
 {
   "expo": {
-    "name": "nutrition-app",
-    "slug": "nutrition-app",
+    "name": "NutriTrack",
+    "slug": "nutritrack",
+    "scheme": "nutritrack",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": false,
+      "bundleIdentifier": "com.example.nutritrack",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Choose progress photos and meal photos from your library.",
+        "NSCameraUsageDescription": "Take progress photos and meal photos."
+      }
     },
     "android": {
+      "package": "com.example.nutritrack",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#E8F7EC",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ]
     },
     "web": {
+      "bundler": "metro",
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "color": "#22A55B"
+        }
+      ],
+      [
+        "@kingstinct/react-native-healthkit",
+        {
+          "NSHealthShareUsageDescription": "NutriTrack reads your steps, active energy, distance, exercise time, weight and resting heart rate to show your daily progress.",
+          "NSHealthUpdateUsageDescription": false,
+          "background": false
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": ""
+      }
     }
   }
 }
