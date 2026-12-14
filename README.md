@@ -4,6 +4,9 @@ Calorie/macro tracking with an Indian food database, goal-aware recipes, weekly-
 and an AI nutrition assistant. Expo SDK 58 · React Native · TypeScript · Expo Router · Zustand · TanStack Query ·
 Supabase · React Hook Form + Zod · Reanimated.
 
+> **How this was built:** NutriTrack is an AI-assisted project, built with Claude Code and
+> VS Code as a learning and portfolio project.
+
 ## Quick start
 
 ```bash
